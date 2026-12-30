@@ -18,6 +18,21 @@ A 3D companion that lives on your desktop. It chats, reminds you of things, keep
 
 **Mac:** open the file and drag Errand into Applications. The first time, macOS refuses to open it: go to **System Settings > Privacy & Security**, scroll down and press **Open Anyway**. The Mac version is new and lightly tested, has no voice input yet, and doesn't update itself.
 
+## Talk to it (Windows)
+
+Switch on **Answer when I say its name** in Settings > Behaviour (a 190 MB download the first time). Then say its name, for example:
+
+- "Panda" and it opens and listens
+- "Panda, walk", "Panda, sleep", "Panda, don't disturb me for 30 minutes"
+- "Panda, change your personality to rabbit" and it turns into the rabbit. From then on, call it Rabbit
+- "Panda, I feel like recording this" and it writes down everything you say, in Notes
+
+The microphone then stays on while Errand runs. The name is recognised on your own computer and sound is never saved. It is off until you switch it on.
+
+## Your diary
+
+Every evening it asks how your day was, and why. On Sunday it sums up your week. When a month (or a year, you choose) is over, it offers you the diary: save it to your Documents with a file your calendar can import, or have it erased. The diary stays on your computer.
+
 ## Connect your apps
 
 Open Errand's settings and choose **Apps**.
