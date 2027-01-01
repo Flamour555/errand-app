@@ -2,7 +2,7 @@
 
 # Errand
 
-A 3D companion that lives on your desktop. It chats, reminds you of things, keeps your work list, and tells you when WhatsApp, Instagram, Telegram, Slack, Teams, mail or your calendar needs you. English and Hinglish. Website: https://flamour555.github.io/errand-app/
+A 3D animal that lives on your desktop. It chats, reminds you of things, keeps your work list, and tells you when WhatsApp, Instagram, Telegram, Slack, Teams, mail or your calendar needs you. English and Hinglish. Website: https://flamour555.github.io/errand-app/
 
 ![The twelve companions](characters.png)
 
